@@ -1,6 +1,10 @@
 # next-prayer (Rust)
 
-A terminal tool that prints today's prayer times and counts down to the next prayer, built on the [`libmuslim-rs`](https://crates.io/crates/libmuslim-rs) crate. It is the companion project for the article "Prayer times in Rust, offline, from the terminal".
+This repository is an example project. It is the finished code for the tutorial **[Prayer times in Rust, offline, from the terminal](https://www.muslimtify.org/blog/prayer-times-in-rust-offline-with-libmuslim)**, which builds it step by step with the [`libmuslim-rs`](https://crates.io/crates/libmuslim-rs) crate. Read the tutorial first if you want to know why the code is written the way it is.
+
+The same tutorial is on [Medium](https://medium.com/@rizkirakasiwi09/prayer-times-in-rust-offline-from-the-terminal-76a95da65398) and [dev.to](https://dev.to/rizukirr/prayer-times-in-rust-offline-from-the-terminal-1kei).
+
+`next-prayer` prints today's prayer times and counts down to the next prayer:
 
 ```text
 $ next-prayer makkah
